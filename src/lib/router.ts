@@ -15,7 +15,7 @@ export function useRoute(): Route {
   useEffect(() => {
     const onHashChange = () => {
       setRoute(currentRoute());
-      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+      window.scrollTo({ top: 0, behavior: 'auto' });
     };
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);
